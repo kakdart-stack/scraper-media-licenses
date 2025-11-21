@@ -1,0 +1,36 @@
+{
+  "licenses": [
+    {
+      "key": "SMV17-FREE-0000",
+      "tier": "FREE",
+      "expires": null,
+      "hwid": "",
+      "disabled": false,
+      "note": "demo free key"
+    },
+    {
+      "key": "SMV17-PRO-1234-ABCD",
+      "tier": "PRO",
+      "expires": "2027-01-01",
+      "hwid": "A1B2C3D4E5F6A7B8C9D0",
+      "disabled": false,
+      "note": "Customer A Laptop"
+    },
+    {
+      "key": "SMV17-ULTRA-9999",
+      "tier": "ULTRA",
+      "expires": "2028-12-31",
+      "hwid": "F0E1D2C3B4A596877869",
+      "disabled": false,
+      "note": "Internal dev machine"
+    },
+    {
+      "key": "SMV17-ENT-2025",
+      "tier": "ENTERPRISE",
+      "expires": "2030-01-01",
+      "hwid": "1234567890ABCDEF1234",
+      "disabled": false,
+      "note": "Enterprise client"
+    }
+  ]
+}
